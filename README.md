@@ -92,6 +92,13 @@ The tools accept `api_key` in the constructor. If omitted, the SDK checks these 
 
 This package also exports all tools under their original `Polaris*` names for backward compatibility. Both `VeroqSearchTool` and `PolarisSearchTool` work identically.
 
+## Links
+
+- [VEROQ](https://veroq.ai) — Interactive demos
+- [API Reference](https://veroq.ai/api-reference) — 300+ endpoints
+- [Python SDK](https://github.com/Veroq-api/veroq-python)
+- [TypeScript SDK](https://github.com/Veroq-api/veroq-js)
+
 ## License
 
 MIT
