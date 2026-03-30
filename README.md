@@ -1,5 +1,10 @@
 # crewai-veroq
 
+[![PyPI](https://img.shields.io/pypi/v/crewai-veroq?color=2EE89A&label=PyPI)](https://pypi.org/project/crewai-veroq/)
+[![Downloads](https://img.shields.io/pypi/dm/crewai-veroq?color=2EE89A)](https://pypi.org/project/crewai-veroq/)
+[![License](https://img.shields.io/badge/license-MIT-2EE89A)](LICENSE)
+[![Python](https://img.shields.io/pypi/pyversions/crewai-veroq?color=2EE89A)](https://pypi.org/project/crewai-veroq/)
+
 VEROQ Intelligence tools for [CrewAI](https://www.crewai.com) agents. Drop verified intelligence into any CrewAI workflow.
 
 ## Install
